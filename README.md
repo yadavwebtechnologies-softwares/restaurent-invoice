@@ -52,3 +52,17 @@ This project demonstrates practical experience in developing browser-based busin
 Yadav Subba
 
 GitHub: https://github.com/yadavwebtechnologies-softwares
+
+## Application Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Invoice Management
+![Invoice Management](screenshots/invoice.png)
+
+### Sales Reports
+![Sales Reports](screenshots/reports.png)
